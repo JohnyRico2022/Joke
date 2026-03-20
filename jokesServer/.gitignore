@@ -1,0 +1,79 @@
+HELP.md
+.gradle
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# KOTLIN / SPRING
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+build/
+target/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# Gradle
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+build/
+out/
+
+
+# IDE: IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+*.log
+
+
+# IDE: Android Studio (на будущее)
+*.jks
+*.keystore
+*.key
+*.p12
+local.properties
+capture/
+externalNativeBuild/
+.cxx/
+*.hprof
+
+#  БАЗЫ ДАННЫХ
+*.db
+*.sql
+*.mdb
+*.sqlite
+*.sqlite3
+!src/main/resources/data.sql  # <-- data.sql оставляем (это сид-данные)
+
+# H2 (если используешь файл вместо mem:)
+*.trace.db
+*.lock.db
+
+# СЕКРЕТЫ И КОНФИГИ
+*.env
+*.pem
+*.key
+application-secret.properties
+firebase-service-account.json
+google-services.json  # <-- Android Firebase (добавишь позже)
+
+#  ОС-специфичное
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+*.swp
+*.swo
+*~
+
+# ДОП
+node_modules/
+npm-debug.log
+yarn-error.log
