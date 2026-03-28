@@ -28,6 +28,7 @@ class JokeService(
             user = userRepository.save(user)
         }
 
+        //TODO В последствии переделать на запрос по категориям
         // Получаем ВСЕ шутки категории
         val allJokes = jokeRepository.findByCategory(category)
 
